@@ -35,7 +35,7 @@
     "vue": "catalog:",
     "vue-i18n": "catalog:",
     "vue-router": "catalog:",
-    "vue-sonner": "^2.0.9"
+    "vue-sonner": "^2.1.0"
   },
   "devDependencies": {
     "@types/lodash-es": "catalog:",
